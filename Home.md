@@ -3,7 +3,9 @@ Welcome to the ElasticSearch-POC wiki!
 ### Pre-requisite:
 
 1) Elasticsearch version 1.7.3 should be installed.
+
 2) Java version 1.7.80 or above should be installed.
+
 3) Project should be imported from https://github.com/kamal-verma03/ElasticSearch-POC.wiki.git to any IDE.
 
 
