@@ -10,9 +10,10 @@ Welcome to the ElasticSearch-POC wiki!
 ### Steps to execute the code:
 
 1) Create elasticsearch mapping using POST request through any rest client.
-   a) POST uri: http://localhost:9200/companies/
 
-   b) Request body should be copied from mappings.json file under src\main\resources\mappings.
+           a) POST uri: http://localhost:9200/companies/
+
+           b) Request body should be copied from mappings.json file under src\main\resources\mappings.
 
 2) Execute AddCompaniesTest Junit test to add dummy companies name.
 
